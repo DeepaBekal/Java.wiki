@@ -5,7 +5,7 @@ Coming to the example of ipod, there can be Classic, Shuffle, Nano, Touch ipods 
 
 So Classic, Shuffle, Nano , Touch can be subclass of ipod, which will inherit/contain same variables & methods and in addition to this can have variables, methods which make them unique.
 
-A subclass can have only 1 direct super class. And a superclass can have unlimited subclasses. By using the keyword __extends__ subclass can inherit from superclass.
+A subclass can have only 1 direct super class. And a superclass can have unlimited subclasses. By using the keyword *__extends__* subclass can inherit from superclass.
 
     class Shuffle extends ipod {
         /*contains code for uniqueness of class Shuffle*/
