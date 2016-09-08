@@ -20,7 +20,7 @@ ___
 
 ___  
 
-1.  __Method Overloading__ or __Compile time Polymorphism__ or __Static Polymorphism__  
+__Method Overloading__ or __Compile time Polymorphism__ or __Static Polymorphism__  
 
 Method overloading is a feature which allows to have multiple methods with the same name and different argument list.  
 Argument list can differ in terms of:  
@@ -42,23 +42,23 @@ Rules of Method Overloading:
 
 Example:  
 
-    class ipod{
+    public class ipod{
    
-    void myipod(String a){
+    public void myipod(String a){
     System.out.println("Color: "+a);
     }
 
-    void myipod(String a, int b){
+    public void myipod(String a, int b){
     System.out.println("Color: "+a+"Qty: "+b);
     }
 
-    double myipod(String a, double b){
+    public double myipod(String a, double b){
     System.out.println("Color: "+a+"Rating: "+b);
     return b*100;
     }
     }
 
-    class ipodRating{
+    public class ipodRating{
     public static void main(String args[]){
     ipod mine = new ipod();
     double rate;
@@ -78,7 +78,7 @@ My ipod rate: 230
 ____
 
 
-2. __Method Overriding__ or __Run time Polymorphism__ or __Dynamic Polymorphism__  
+__Method Overriding__ or __Run time Polymorphism__ or __Dynamic Polymorphism__  
 
 Child class(sub class) can have same name of method as that of in parent class(super class or base class), in such case the child class(sub class) overrides the parent class(super class) without even touching the source code of the parent class. The child class can have its own method implementation with the same name as of parent class, and the object of sub class implements the method implementation defined in the sub class rather than parent class. This feature is known as Method Overriding.  
 
@@ -92,6 +92,59 @@ Rules of Method Overriding:
 * constructors cannot be overridden  
 * It allows user to achieve run time polymorphism.  
 
+Example:  
 
+    public class ipod{
+    public void displayipod(){
+     System.out.println("Display track number");
+    }
+    }
 
+    public class advanceipod extends ipod{
+    public void displayipod(){
+     System.out.println("Display track number and track name");
+    }
+    }
+    
+    public class generationipod{
+    public void static main(String args[]){
+     ipod gen1 = new ipod();
+     advanceipod gen2 = new advanceipod();
+     gen1.displayipod();
+     gen2.displayipod();
+    }
+    } 
 
+Output:  
+Display track number  
+Display track number and track name  
+____  
+
+__super keyword in Overriding__  
+
+To invoke a super class' Overridden method in the sub class, the keyword __super__ is used.  
+Example:  
+
+    public class ipod{
+    public void displayipod(){
+     System.out.println("Display track number");
+    }
+    }
+
+    public class advanceipod extends ipod{
+    public void displayipod(){
+     super.displayipod();                        //invokes super class method
+     System.out.println("Display track number and track name");
+    }
+    }
+    
+    public class generationipod{
+    public void static main(String args[]){
+     ipod gen1 = new advanceipod();               //ipod reference but advanceipod object
+     gen1.displayipod();
+    }
+    } 
+
+Output:  
+Display track number  //generated from super keyword in sub class
+Display track number and track name //generated from sub class
