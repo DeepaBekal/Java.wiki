@@ -16,30 +16,30 @@ The derived class is called a sub class and the base class is called as super cl
 The sub class inherits all members and methods of super class which are public or protected. But sub class cannot inherit member or methods of super class if declared as private. Private instance variables of super class can only be accessed by sub class only through public methods of super class.  
 Example:  
 
-class ipod{
+    class ipod{
       String name;
       private int ID;
       private String playList;
       private RandomGenerator rgen = new RandomGenerator();
 
       public void setPlayList(String b){
-      playList = b;
+        playList = b;
       }
       public String getPlayList(){
-      return playList;
+        return playList;
       }
       public int getID(){      
-      ID = 100*(rgen.nextInt(1,99));
-      return ID;
+        ID = 100*(rgen.nextInt(1,99));
+        return ID;
       }
       public void printIt(){
-      System.out.println("ipod name: "+name);
-      System.out.println("ipod id: "+ID);
-      System.out.println("ipod play list: "+playList);
-    }
+        System.out.println("ipod name: "+name);
+        System.out.println("ipod id: "+ID);
+        System.out.println("ipod play list: "+playList);
+      }
     }
 
-class advanceipod extends ipod{
+    class advanceipod extends ipod{
      int songCount;
      public void advanceprintIt(){
        System.out.println("ipod name is: "+name);
@@ -56,7 +56,7 @@ class advanceipod extends ipod{
        nano.setPlayList("Rock");
        nano.songCount=100;
        nano.advanceprintIt();
-       }
+      }
     }  
 
 Output:  
