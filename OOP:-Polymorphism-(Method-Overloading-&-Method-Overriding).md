@@ -140,7 +140,7 @@ Example:
     
     public class generationipod{
     public void static main(String args[]){
-     ipod gen1 = new advanceipod();               //ipod reference but advanceipod object
+     ipod gen1 = new advanceipod();               //ipod reference but advanceipod object, can also be advanceipod gen1=new advanceipod()
      gen1.displayipod();
     }
     } 
