@@ -5,8 +5,62 @@ Coming to the example of ipod, there can be Classic, Shuffle, Nano, Touch ipods 
 
 So Classic, Shuffle, Nano , Touch can be subclass of ipod, which will inherit/contain same variables & methods and in addition to this can have variables, methods which make them unique.
 
-A subclass can have only 1 direct super class. And a superclass can have unlimited subclasses. By using the keyword *__extends__* subclass can inherit from superclass.
+Inheritance is a compile-time mechanism. A subclass can have only 1 direct super class. And a superclass can have unlimited subclasses. This is because Java does not support multiple inheritance. By using the keyword *__extends__* subclass can inherit from superclass.
 
     class Shuffle extends ipod {
         /*contains code for uniqueness of class Shuffle*/
+    }  
+
+Inheritance allows a class to use properties and methods of another class.  
+The derived class is called a sub class and the base class is called as super class.  
+The sub class inherits all members and methods of super class which are public or protected. But sub class cannot inherit member or methods of super class if declared as private. Private instance variables of super class can only be accessed by sub class only through public methods of super class.  
+Example:  
+
+class ipod{
+      String name;
+      private int ID;
+      private String playList;
+      private RandomGenerator rgen = new RandomGenerator();
+
+      public void setPlayList(String b){
+      playList = b;
+      }
+      public String getPlayList(){
+      return playList;
+      }
+      public int getID(){      
+      ID = 100*(rgen.nextInt(1,99));
+      return ID;
+      }
+      public void printIt(){
+      System.out.println("ipod name: "+name);
+      System.out.println("ipod id: "+ID);
+      System.out.println("ipod play list: "+playList);
     }
+    }
+
+class advanceipod extends ipod{
+     int songCount;
+     public void advanceprintIt(){
+       System.out.println("ipod name is: "+name);
+       System.out.println("ipod id is: "+getID()); 
+       System.out.println("ipod play list is: "+getPlayList());
+       System.out.println("ipod song count is: "+songCount);      
+     }
+    }
+
+    public class myipod{
+      public static void main(String args[]){
+       advanceipod nano = new advanceipod();
+       nano.name ="Dewy";
+       nano.setPlayList("Rock");
+       nano.songCount=100;
+       nano.advanceprintIt();
+       }
+    }  
+
+Output:  
+ipod name is: Dewy  
+ipod id is: 8900  
+ipod play list is: Rock  
+ipod song count is: 100  
