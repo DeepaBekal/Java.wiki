@@ -49,4 +49,10 @@ Example:
 Output:  
 My ipod name is Daisy and ID is 800  
 
-So in the above mentioned example name & ID are private instance variables and can be accessed only via setName(), getName(), getID public methods. But the inside implementation of the methods remain hidden. It can be well understood by getID method, while generating the ID, no outside class other than the same class will know the internal implementation og generating the ID.
+So in the above mentioned example name & ID are private instance variables and can be accessed only via setName(), getName(), getID public methods. But the inside implementation of the methods remain hidden. It can be well understood by getID method, while generating the ID, no outside class other than the same class will know the internal implementation of generating the ID.
+
+__Advantages of Encapsulation__  
+
+1. Improves maintainability, flexibility, re-usability : The internal implementation of public methods can be changed or improved or enhanced any time without disturbing the external accessibility, without breaking the classes which uses the code.  
+2. According to the application needs fields can be made read-only or write-only. By defining only setter methods write-only can be implemented, similarly by defining getter methods  read-only can be implemented.  
+3. Implementation stays hidden from the user.
