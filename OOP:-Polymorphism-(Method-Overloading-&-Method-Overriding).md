@@ -82,6 +82,8 @@ __Method Overriding__ or __Run time Polymorphism__ or __Dynamic Polymorphism__
 
 Child class(sub class) can have same name of method as that of in parent class(super class or base class), in such case the child class(sub class) overrides the parent class(super class) without even touching the source code of the parent class. The child class can have its own method implementation with the same name as of parent class, and the object of sub class implements the method implementation defined in the sub class rather than parent class. This feature is known as Method Overriding.  
 
+*Note: Since in Method overriding both sub class and super class has same method, Compiler does not figure out which method to call at compile-time. Hence JVM during runtime decides which method to be called , so it is also called as Run-time Polymorphism or Dynamic Polymorphism.*
+
 Rules of Method Overriding:  
 * Applies only to inherited methods  
 * Object type (whether object is of child or parent class) determines which overridden method will be used at run time  
@@ -140,7 +142,7 @@ Example:
     
     public class generationipod{
     public void static main(String args[]){
-     ipod gen1 = new advanceipod();               //ipod reference but advanceipod object, can also be advanceipod gen1=new advanceipod()
+     ipod gen1 = new advanceipod();//ipod reference but advanceipod object, can also be advanceipod gen1=new advanceipod()
      gen1.displayipod();
     }
     } 
