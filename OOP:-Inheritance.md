@@ -102,20 +102,20 @@ As we know single inheritance is supported in Java, but not multiple inheritance
 Example:  
 
 
-interface ipod1
-{
+    interface ipod1
+    {
      public void ipodA();
-}
-interface shuffle extends ipod1
-{
+    }
+    interface shuffle extends ipod1
+    {
      public void shuffleB();
-}
-interface nano extends ipod1
-{
+    }
+    interface nano extends ipod1
+    {
      public void nanoC();
-}
-class touch implements shuffle, nano
-{
+    }
+    class touch implements shuffle, nano
+    {
     public void ipodA()
     {
          System.out.println("ipodA");
@@ -135,12 +135,12 @@ class touch implements shuffle, nano
          obj1.shuffleB();
          obj1.nanoC();
      }
-}  
+    }  
 
 Output:  
-ipodA
-shuffleB
-nanoC  
+ipodA  
+shuffleB  
+nanoC     
 
 So in this example interface shuffle and nano extend interface ipod1. Class touch extends interface shuffle and nano. In this way hybrid inheritance can be achieved. Single inheritance ipod1 with 2 sub interface shuffle and nano. Multiple inheritance with class touch implementing two interfaces shuffle and nano.  
 Eventhough class touch did not implement interface ipod1, it has to define ipodA method since shuffle and nano extend ipod1 interface.
