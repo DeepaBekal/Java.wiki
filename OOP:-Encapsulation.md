@@ -20,7 +20,7 @@ The whole idea behind Encapsulation is to hide the implementation details from i
 *When a instance variable is made private, it can only be accessed from within the same class. No outside member can access private instance variable. To facilitate setting or getting values of the private instance variable, public methods getters/setters can be defined to access the private variables through public methods. Thus making the private variables and the implementation hidden for outside classes, this way information hiding or Encapsulation is achieved.*
 
 Example:
-    '''java
+
     public class ipod{
       private String name;
       private int ID;
