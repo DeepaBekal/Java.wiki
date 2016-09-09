@@ -17,18 +17,18 @@ The sub class inherits all members and methods of super class which are public o
 Example:  
 
     class ipod{
-      String name;
-      private int ID;
-      private String playList;
+      String name;  //variable is not private , so can be accessed by sub class directly
+      private int ID;  //private variables, can be accessed by sub class only through public methods
+      private String playList;  //private variables, can be accessed by sub class only through public methods
       private RandomGenerator rgen = new RandomGenerator();
 
-      public void setPlayList(String b){
+      public void setPlayList(String b){  //public method setter to access private variable
         playList = b;
       }
-      public String getPlayList(){
+      public String getPlayList(){  //public method getter to access private variable
         return playList;
       }
-      public int getID(){      
+      public int getID(){      //read-only variable ID, getter public method
         ID = 100*(rgen.nextInt(1,99));
         return ID;
       }
@@ -42,10 +42,10 @@ Example:
     class advanceipod extends ipod{
      int songCount;
      public void advanceprintIt(){
-       System.out.println("ipod name is: "+name);
-       System.out.println("ipod id is: "+getID()); 
-       System.out.println("ipod play list is: "+getPlayList());
-       System.out.println("ipod song count is: "+songCount);      
+       System.out.println("ipod name is: "+name);  //public variable of super class directly accessible from sub class
+       System.out.println("ipod id is: "+getID()); //private variable of super class access via public method
+       System.out.println("ipod play list is: "+getPlayList());  //private variable of super class access via public method
+       System.out.println("ipod song count is: "+songCount);  //unique variable of the sub class     
      }
     }
 
@@ -64,3 +64,14 @@ ipod name is: Dewy
 ipod id is: 8900  
 ipod play list is: Rock  
 ipod song count is: 100  
+
+Hence a sub class inherits all the variables and methods of the super class. And when variables and methods are private, it cannot be inherited by the sub class. Private variables can be accessed directly in its own class. For a sub class to access private variables of super class through public method as shown in the example.  
+
+*Note: The sub class cannot inherit variables or methods of super class , if the variables or methods with same name as of the super class is defined in sub class , which will lead to overriding and sub class method definition is executed.*  
+
+____  
+
+__Types of Inheritance__  
+
+*__1.Single Inheritance__*  
+
