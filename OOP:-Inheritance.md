@@ -95,3 +95,52 @@ When a class B, C, D is derived from class A, it is called as Hierarchical Inher
 
 *__5.Hybrid Inheritance__*  
 
+Hybrid inheritance is a combination of *Single* and *Multiple* Inheritance.  
+*Java does NOT support hybrid inheritance by using just classes. But Java does support hybrid inheritance using interfaces.*  
+As we know single inheritance is supported in Java, but not multiple inheritance. And by definition Hybrid inheritance is combination of single and multiple inheritance. Since one class cannot extend more than one class, hybrid inheritance can be achieved by interfaces. Java allows implementation of multiple interfaces by a single class.  
+
+Example:  
+
+
+interface ipod1
+{
+     public void ipodA();
+}
+interface shuffle extends ipod1
+{
+     public void shuffleB();
+}
+interface nano extends ipod1
+{
+     public void nanoC();
+}
+class touch implements shuffle, nano
+{
+    public void ipodA()
+    {
+         System.out.println("ipodA");
+    }
+    public void shuffleB()
+    {
+         System.out.println("shuffleB");
+    }
+    public void nanoC()
+    {
+         System.out.println("nanoC");
+    }
+    public static void main(String args[])
+    {
+         touch obj1= new touch();
+         obj1.ipodA();
+         obj1.shuffleB();
+         obj1.nanoC();
+     }
+}  
+
+Output:  
+ipodA
+shuffleB
+nanoC  
+
+So in this example interface shuffle and nano extend interface ipod1. Class touch extends interface shuffle and nano. In this way hybrid inheritance can be achieved. Single inheritance ipod1 with 2 sub interface shuffle and nano. Multiple inheritance with class touch implementing two interfaces shuffle and nano.  
+Eventhough class touch did not implement interface ipod1, it has to define ipodA method since shuffle and nano extend ipod1 interface.
