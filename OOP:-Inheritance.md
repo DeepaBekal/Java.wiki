@@ -75,3 +75,23 @@ __Types of Inheritance__
 
 *__1.Single Inheritance__*  
 
+When a class B extends another class B, then it is called as Single Inheritance. Class A is the super class/base class/ parent class and Class B is sub class/ derived class/ child class.  
+
+*__2.Multiple Inheritance__(NOT supported in Java)*  
+
+When a class is extending more than one base class it is called as Multiple Inheritance. The problem with Multiple Inheritance is that the Derived class has to manage dependency on two base classes.  
+
+Multiple Inheritance is rarely used in software projects, it leads to complications in the hierarchy. Java, C#, SmallTalk do NOT support Multiple Inheritance. C++ supports Multiple Inheritance.  
+
+*__3.Multilevel Inheritance__*  
+
+When Class C is derived from Class B, and Class B is derived from Class A, it is called as Multilevel Inheritance.  
+The Object of Class C can access public methods of Class B as well as Class A.  
+Example: Class nano extends Class Shuffle and Class shuffle extends Class ipod. Now the object of Class nano inherits public variables and methods of ipod and shuffle.  
+
+*__4.Hierarchical Inheritance__*  
+
+When a class B, C, D is derived from class A, it is called as Hierarchical Inheritance. That is a super class having multiple sub classes.  
+
+*__5.Hybrid Inheritance__*  
+
