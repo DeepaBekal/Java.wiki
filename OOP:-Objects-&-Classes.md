@@ -22,7 +22,7 @@ Classes are like blue print or a pattern of similar objects. There may be many i
 So, your ipod is an instance of (copy of) class of object called as ipod (blueprint/pattern).
 
 Example:
-
+```java
     Class ipod {
     boolean onOff = true;
     int volume = 5;
