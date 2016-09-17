@@ -6,16 +6,16 @@ Coming to the example of ipod, there can be Classic, Shuffle, Nano, Touch ipods 
 So Classic, Shuffle, Nano , Touch can be subclass of ipod, which will inherit/contain same variables & methods and in addition to this can have variables, methods which make them unique.
 
 Inheritance is a compile-time mechanism. A subclass can have only 1 direct super class. And a superclass can have unlimited subclasses. This is because Java does not support multiple inheritance. By using the keyword *__extends__* subclass can inherit from superclass.
-
+```java
     class Shuffle extends ipod {
         /*contains code for uniqueness of class Shuffle*/
     }  
-
+```
 Inheritance allows a class to use properties and methods of another class.  
 The derived class is called a sub class and the base class is called as super class.  
 The sub class inherits all members and methods of super class which are public or protected. But sub class cannot inherit member or methods of super class if declared as private. Private instance variables of super class can only be accessed by sub class only through public methods of super class.  
 Example:  
-
+```java
     class ipod{
       String name;  //variable is not private , so can be accessed by sub class directly
       private int ID;  //private variables, can be accessed by sub class only through public methods
@@ -58,7 +58,7 @@ Example:
        nano.advanceprintIt();
       }
     }  
-
+```
 Output:  
 ipod name is: Dewy  
 ipod id is: 8900  
@@ -101,7 +101,7 @@ As we know single inheritance is supported in Java, but not multiple inheritance
 
 Example:  
 
-
+```java
     interface ipod1
     {
      public void ipodA();
@@ -136,7 +136,7 @@ Example:
          obj1.nanoC();
      }
     }  
-
+```
 Output:  
 ipodA  
 shuffleB  
