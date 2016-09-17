@@ -1,3 +1,5 @@
+>__A program works on any platform without making any changes to the code and it is possible because of Java Virtual Machine(JVM)__  
+
 *To get the java version, go to cmd and type in java -version, press enter*  
 *Java SDK file will have both Java compiler & JVM(Java Virtual Machine) for a Java class to run*  
 *Byte code i.e., a .class file and JVM together make Java a portable language. Java is platform-independent whereas as the JVM is platform-dependent. Since the JVM translates the byte code into machine language and machine language depends on the Operating System being used, hence JVM is platform(OS) dependent.*  
