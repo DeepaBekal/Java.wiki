@@ -13,9 +13,9 @@
   }
  }
 ```
-This will give a compilation error.
-*__Good practice to have final variables in all caps.__*  
-*__If a blank final variable is declared, it has to be defined in the constructor.__*  
+This will give a compilation error.  
+*Good practice to have final variables in all caps.*   
+*If a blank final variable is declared, it has to be defined in the constructor.*  
 
 2.__final method:__  
 >__A final method cannot be overridden.__  
@@ -39,5 +39,16 @@ Example:
 ```
 Will give compilation error.  
 
+3.__final class:__  
+>__A new class cannot extend a final class.__  
 
+__final keyword:__  
+* constructor cannot be declared as final.  
+* local final variable must be initialized during declaration.  
+* all variables declared in interface are by default final.  
+* if method parameters are declared final, then it cannot be changed.  
+* __final__, _finally__, __finalize__ are 3 different terms.  
+
+__finally__ is used in exception handling.  
+__finalize__ is a method called by JVM during garbage collection.  
 
