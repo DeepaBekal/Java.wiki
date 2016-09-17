@@ -10,15 +10,15 @@ Constructors:
 Whenever an object of a class is created with __new__ keyword, constructor is called.  
 ----  
 *Note:*  
-Object of a class ipod is declared :   
+Object of a class ipod is declared:   
 ```java
-ipod my;
+ ipod my;
 ```
-Object of a class ipod is created :+1: ```java
+Object of a class ipod is created:
+```java
 ipod my = new ipod;
 ```
-----  
-
+----
 Types of Constructors:  
 
 1.__Default Constructor__: When no constructor is defined by us, Java defines one and it is not visible but present.    
