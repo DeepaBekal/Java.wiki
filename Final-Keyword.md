@@ -47,7 +47,7 @@ __final keyword:__
 * local final variable must be initialized during declaration.  
 * all variables declared in interface are by default final.  
 * if method parameters are declared final, then it cannot be changed.  
-* __final__, _finally__, __finalize__ are 3 different terms.  
+* __final__, __finally__, __finalize__ are 3 different terms.  
 
 __finally__ is used in exception handling.  
 __finalize__ is a method called by JVM during garbage collection.  
