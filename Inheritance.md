@@ -1,4 +1,6 @@
 # Inheritance
+>__New class is derived from existing class. New derived class can inherit variables and methods from base class if declared as public or protected in base class.__  
+
 
 Different kind of objects can have certain common features common in between them.
 Coming to the example of ipod, there can be Classic, Shuffle, Nano, Touch ipods which share the characteristics of ipod. These ipods share common features and added new features to each one of them.
