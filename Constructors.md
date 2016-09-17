@@ -4,10 +4,19 @@
  
 Constructors:  
 * looks like a method but they do NOT have return type.  
-* should have same name as class.
+* should have same name as class.  
+* cannot be static, final , abstract, synchronized unlike method.
+* normal class or a abstract class, it will have a constructor.  
+* can have access specifier public or private.  
+* even method can have same name as class, but distinguished by return type.  
+* constructor overloading(no-arg or parameterized) is possible but not overriding(child class cannot have same name constructor).
+* constructor is not inherited.  
+* interfaces do no have constructors.  
+* 
 
 *How constructors are called?*  
 Whenever an object of a class is created with __new__ keyword, constructor is called.  
+
 ----  
 *Note:*  
 Object of a class ipod is declared:   
