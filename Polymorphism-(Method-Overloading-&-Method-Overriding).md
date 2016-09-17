@@ -1,7 +1,6 @@
 # Polymorphism
->*Dictionary: poly = multiple, morph = change*  
-  
-*__Polymorphism is the ability of a method to behave differently based on the object it is acting upon.__*  
+>*Dictionary: poly = multiple, morph = change*    
+__Polymorphism is the ability of a method to behave differently based on the object it is acting upon.__  
 
 *Single interface having multiple implementations. In our example of ipod, the user interface in a ipod shuffle has up, down, right, left buttons. With the use of a single right button(interface corresponding to method) the song can be fast forwarded(defined in right button method) or next track can be played(defined in right button method). This depends on the user input type, suppose say a single click(input/argument/parameter) on right button plays the next track whereas a press & hold(input/argument/parameter) on right button fast forwards the song being played.*  
 
