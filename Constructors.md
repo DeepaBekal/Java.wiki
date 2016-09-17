@@ -12,7 +12,6 @@ Constructors:
 * constructor overloading(no-arg or parameterized) is possible but not overriding(child class cannot have same name constructor).
 * constructor is not inherited.  
 * interfaces do no have constructors.  
-* 
 
 *How constructors are called?*  
 Whenever an object of a class is created with __new__ keyword, constructor is called.  
