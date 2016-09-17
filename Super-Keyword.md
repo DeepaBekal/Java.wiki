@@ -54,7 +54,7 @@ Constructor of sub class
 
 *While adding super() in sub class constructor super() should be the first statement otherwise it will lead to compilation error. Parameterized constructor of super class can also be called in sub class constructor by super(argument).*  
 
-2.__super.method_name:__  
+3.__super.method_name:__  
 >__To call the overridden method of super class from sub class method.__  
 
 ```java
@@ -81,7 +81,7 @@ Constructor of sub class
 Output:  
 Overriding method of sub class   
 Overridden method of super class  
-
+*If the method of super class in not overridden then no need to use super while calling the method from sub class.*  
 
  
 
