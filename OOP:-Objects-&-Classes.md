@@ -8,7 +8,7 @@ For example:
 A ipod has State: ON, OFF, Volume, Previous, Next (In software these become the variables)
 A Computer has Behavior: Turn On, Turn off, goToPrevious, goToNext, increaseVolume, decreaseVolume, playPauseStop (In software these become the methods)
 
-So an Objects in software has variables and methods. Variables are accessible to users through methods. By hiding the internal state/variable and exposing the interaction to the variable through behavior/methods , is an important aspect of OOP. By doing this the internal complexity in order perform certain actions remains hidden but performing the action is available to the user.
+So Objects in software has variables and methods. Variables are accessible to users through methods. By hiding the internal state/variable and exposing the interaction to the variable through behavior/methods , is an important aspect of OOP. By doing this the internal complexity in order perform certain actions remains hidden but performing the action is available to the user.
 
 By bringing together state & behavior or variable & methods which defines an object has various benefits:
 * Modularity :Each object can be defined and its source code can be maintained independently and exclusively of the other objects. And can be reused across the system. 
@@ -49,9 +49,9 @@ Example:
         System.out.println("ipod is "+onOff+" volume is: "+vol+" track number is: "+trk+"State is: "+play);
     }
     }
-
+```
 Once a class is defined like shown above, copy of/instance of this class can be created i.e., Object.
-
+```java
     class myipod {
     public static void main(Strings[] args){
     ipod blue = new ipod();
@@ -62,7 +62,7 @@ Once a class is defined like shown above, copy of/instance of this class can be 
     blue.printIpod();
     }
     }
-
+```
 Output:
 
 ipod is true volume is: 5 track number is: 3 State is: true
