@@ -1,7 +1,7 @@
-#OOP: Objects & Classes#
 ### OOP stands for Object Oriented Programming.
 ## Object  
 >__Object have state and behavior__  
+
 Software Objects are similar to real world objects. Like real world objects have state and behavior associated with them.
 
 For example: 
@@ -19,6 +19,7 @@ By bringing together state & behavior or variable & methods which defines an obj
 
 ## Class
 >__Classes are like blue print or a pattern of similar objects.__  
+ 
 There may be many ipods all of the same make and model, all of them made from a same blue print or pattern and has same components. 
 
 So, your ipod is an instance of (copy of) class of object called as ipod (blueprint/pattern).
