@@ -1,6 +1,6 @@
 # Encapsulation  
 >*Dictionary encapsulate = enclose in a capsule*  
->*Encapsulation simply means encapsulating information or details or knowledge within an object.*  
+>__Encapsulation simply means encapsulating information or details or knowledge within an object.__  
 
 Encapsulation is also called as __*Information Hiding*__.  
 The whole idea behind Encapsulation is to hide the implementation details from its users.  
