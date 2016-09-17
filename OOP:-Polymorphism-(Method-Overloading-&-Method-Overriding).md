@@ -41,7 +41,7 @@ Rules of Method Overloading:
 * Overloaded method can have different access modifier(public / private).
 
 Example:  
-
+```java
     public class ipod{
    
     public void myipod(String a){
@@ -68,7 +68,7 @@ Example:
     System.out.println("My ipod rate: "+rate);
     }
     }
-
+```
 Output:    
 Color: silver  
 Color: black Rating: 2  
@@ -95,7 +95,7 @@ Rules of Method Overriding:
 * It allows user to achieve run time polymorphism.  
 
 Example:  
-
+```java
     public class ipod{
     public void displayipod(){
      System.out.println("Display track number");
@@ -116,7 +116,7 @@ Example:
      gen2.displayipod();
     }
     } 
-
+```
 Output:  
 Display track number  
 Display track number and track name  
@@ -126,7 +126,7 @@ __super keyword in Overriding__
 
 To invoke a super class' Overridden method in the sub class, the keyword __super__ is used.  
 Example:  
-
+```java
     public class ipod{
     public void displayipod(){
      System.out.println("Display track number");
@@ -146,7 +146,7 @@ Example:
      gen1.displayipod();
     }
     } 
-
+```
 Output:  
 Display track number  (*Note: generated from super keyword in sub class.*)  
 Display track number and track name  (*Note: generated from sub class.*)
