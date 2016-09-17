@@ -75,7 +75,7 @@ __Types of Inheritance__
 
 *__1.Single Inheritance__*  
 
-When a class B extends another class B, then it is called as Single Inheritance. Class A is the super class/base class/ parent class and Class B is sub class/ derived class/ child class.  
+When a class B extends another class A, then it is called as Single Inheritance. Class A is the super class/base class/ parent class and Class B is sub class/ derived class/ child class.  
 
 *__2.Multiple Inheritance__(NOT supported in Java)*  
 
